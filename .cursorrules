@@ -34,7 +34,7 @@ scripts/
   analyze.py           # Statistical analysis (ANOVA, Tukey, tables)
   queries.mjs          # All 50 queries with scoring rubrics
   contexts.mjs         # Markdown and structured context blobs for Stage 1
-  models.mjs           # API caller for Claude, GPT-4o, Gemini
+  models.mjs           # API caller for Claude, GPT, Gemini
   scorer.mjs           # Deterministic scoring engine
 results/              # Output JSON files go here
 scoring/              # Human scoring rubrics and sheets

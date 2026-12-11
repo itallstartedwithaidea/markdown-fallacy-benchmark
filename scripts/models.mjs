@@ -39,8 +39,8 @@ async function fetchWithRetry(url, options, retries = MAX_RETRIES) {
 // Earlier versions of this repo used claude-sonnet-4-20250514, gpt-4o and
 // gemini-2.0-flash. The first and last are no longer served by their APIs.
 const CLAUDE_MODEL = process.env.CLAUDE_MODEL || "claude-sonnet-5-5";
-const OPENAI_MODEL = process.env.OPENAI_MODEL || "gpt-5.2";
-const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.6-flash";
+const OPENAI_MODEL = process.env.OPENAI_MODEL || "gpt-6.2-sol";
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.8-flash";
 const MAX_TOKENS = 8000; // newer models think before they answer
 
 // An API error must stop the run. Scored as an answer, it would count as a zero.

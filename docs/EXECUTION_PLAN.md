@@ -10,7 +10,7 @@
   - Realistic 15-campaign Google Ads MCC corpus (3 accounts, budget pools, audience overlaps, manager transitions)
   - Same facts encoded as flat markdown AND structured entity-relationship graph
   - Deterministic scoring engine (element matching, not LLM grading — removes circular bias)
-  - Multi-model support (Claude, GPT-4o, Gemini)
+  - Multi-model support (Claude, GPT, Gemini)
   - 3 runs per condition for statistical reliability
   - Automatic analysis with means, standard deviations, per-level breakdowns
 
@@ -206,7 +206,7 @@ Pairwise comparisons between all conditions at each level.
 Key comparison: markdown vs graph at L3 (this is the kill shot).
 
 **Secondary analyses:**
-- Per-model breakdown (does the effect replicate across Claude, GPT-4o, Gemini?)
+- Per-model breakdown (does the effect replicate across Claude, GPT, Gemini?)
 - Element-level analysis (which specific elements do markdown responses miss?)
 - Response length analysis (do structured responses tend to be longer or shorter?)
 - Retrieval failure analysis for vector condition (which queries retrieved wrong chunks?)
