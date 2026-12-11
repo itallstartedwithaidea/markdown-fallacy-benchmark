@@ -43,7 +43,7 @@ See [CURSOR_INSTRUCTIONS.md](CURSOR_INSTRUCTIONS.md) for detailed step-by-step.
 
 - **Deterministic scoring** — Element matching, not LLM-as-judge. No circular bias.
 - **Three complexity levels** — L1 (factual lookup), L2 (multi-hop relational), L3 (strategic synthesis)
-- **Multi-model** — Claude Sonnet, GPT-4o, Gemini Flash. Tests generalizability.
+- **Multi-model** — Claude Sonnet, GPT and Gemini Flash. Set `CLAUDE_MODEL`, `OPENAI_MODEL` or `GEMINI_MODEL` in `.env` to change versions.
 - **Reproducible** — All code, queries, rubrics, and corpus included. Total cost < $30.
 - **Human validation** — L3 queries scored by 3 human raters with inter-rater reliability.
 

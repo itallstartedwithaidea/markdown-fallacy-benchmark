@@ -35,7 +35,7 @@ node scripts/stage1_run.mjs
 ```
 
 **What it does:**
-- Sends 30 queries to each available model (Claude, GPT-4o, Gemini)
+- Sends 30 queries to each available model (Claude, GPT, Gemini)
 - Each query sent twice: once with flat markdown context, once with structured relational context
 - Repeated 3 times for reliability
 - Scores every response with deterministic element matching
